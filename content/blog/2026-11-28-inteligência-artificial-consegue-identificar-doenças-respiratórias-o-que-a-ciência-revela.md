@@ -12,7 +12,7 @@ keywords: Inteligência artificial na medicina, ChatGPT e saúde, inteligência
   artificial no diagnóstico médico, doenças respiratórias, diagnóstico
   respiratório, pneumologista em Cachoeiro de Itapemirim, saúde respiratória,
   tecnologia na medicina, Otimize.
-published: false
+published: true
 ---
 Quem nunca pesquisou na internet sobre uma tosse persistente, uma falta de ar ou uma dor no peito? Com a popularização da inteligência artificial (IA), essa prática ganhou uma nova dimensão.
 
