@@ -10,7 +10,7 @@ image: /imagens/blog/captura-de-tela-2026-11-28-014707.png
 keywords: Vacina contra tabagismo, vacina contra nicotina, tratamento do
   tabagismo em Cachoeiro de Itapemirim, como parar de fumar, dependência de
   nicotina, pneumologista em Cachoeiro de Itapemirim, Otimize Saúde.
-published: false
+published: true
 ---
 Já imaginou uma vacina capaz de reduzir a sensação de prazer provocada pelo cigarro?
 
