@@ -10,7 +10,7 @@ description: A COVID-19 possui tratamento antiviral específico, disponível
 image: /imagens/blog/paxlovid_-tratamento-da-covid-19-1-.png
 keywords: COVID-19, coronavírus, Paxlovid, tratamento da COVID-19, antiviral,
   nirmatrelvir, ritonavir, SUS, pneumologia, Cachoeiro de Itapemirim.
-published: false
+published: true
 ---
 Com o aumento recente da circulação da COVID-19, é importante lembrar que já existe um medicamento específico para o tratamento da doença: o Paxlovid, uma associação dos antivirais nirmatrelvir e ritonavir.
 
