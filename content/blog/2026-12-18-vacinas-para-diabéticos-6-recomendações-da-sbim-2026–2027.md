@@ -7,7 +7,7 @@ description: Conheça as 6 vacinas recomendadas para pessoas com diabetes pela
 image: /imagens/blog/logótipo-otimize-em-roxo-e-teal-1-.png
 keywords: vacinas para diabéticos, diabetes e vacinação, Pneumo 20,
   herpes-zóster, vacina VSR, clínica de vacinação em Cachoeiro de Itapemirim.
-published: false
+published: true
 ---
 Cuidar do diabetes vai muito além de controlar a glicemia. Pessoas com diabetes tipo 1 ou tipo 2 apresentam maior vulnerabilidade a determinadas infecções, que podem provocar descompensação da doença, complicações e internações hospitalares.
 
