@@ -7,6 +7,7 @@ description: As mudanças climáticas, o aumento das temperaturas, as chuvas e o
   efeitos do El Niño podem favorecer a transmissão da dengue em 2027. Entenda
   por que a vacinação antecipada é importante, quem pode receber a vacina Qdenga
   e como se proteger em Cachoeiro de Itapemirim.
+image: /imagens/blog/dengue.png
 keywords: Dengue 2027, vacina contra dengue, Qdenga, mudanças climáticas e
   dengue, El Niño 2027, dengue no verão, Aedes aegypti, prevenção da dengue,
   dengue no Espírito Santo, dengue em Cachoeiro de Itapemirim, vacina da dengue
