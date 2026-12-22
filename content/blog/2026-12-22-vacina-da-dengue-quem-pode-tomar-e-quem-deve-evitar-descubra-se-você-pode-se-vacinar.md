@@ -18,7 +18,7 @@ keywords: vacina contra dengue, vacina da dengue, quem pode tomar vacina da
   vacina dengue SUS, vacina dengue particular, vacina dengue Butantan, prevenção
   da dengue, vacinação contra dengue no Espírito Santo, vacina dengue Cachoeiro
   de Itapemirim, clínica de vacinação em Cachoeiro de Itapemirim, Otimize Saúde
-published: false
+published: true
 ---
 Você sabia que é possível ter dengue até quatro vezes e que uma nova infecção pode aumentar o risco de desenvolver formas graves da doença?
 
