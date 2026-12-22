@@ -8,6 +8,7 @@ description: Você sabia que nem todas as pessoas podem tomar a vacina contra a
   pode se vacinar? Descubra quem pode receber a vacina, quais são as
   contraindicações, como funciona o esquema vacinal e o que você precisa saber
   para proteger sua saúde e a de sua família.
+image: /imagens/blog/vacina_dengue_otimize.jpg
 keywords: vacina contra dengue, vacina da dengue, quem pode tomar vacina da
   dengue, quem não pode tomar vacina da dengue, contraindicações da vacina da
   dengue, Qdenga, vacina dengue 2027, vacina dengue para adultos, vacina dengue
